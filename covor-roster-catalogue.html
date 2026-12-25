@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="C.O.V.O.R. — Classic October's Very Own Records. Official artist roster and music catalogue.">
+  <title>C.O.V.O.R. — Official Roster & Catalogue</title>
+  <style>
+    :root { color-scheme: dark; --gold:#e8bd55; --red:#c91f2b; --ink:#08080b; --muted:#b7b3b3; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; color:#f6f1e8;
+      font-family:Arial,Helvetica,sans-serif;
+      background:radial-gradient(ellipse at 80% 12%, #501016 0, transparent 34%),
+                 radial-gradient(ellipse at 10% 85%, #251018 0, transparent 36%), var(--ink);
+    }
+    header { padding:26px 7vw; border-bottom:1px solid #ffffff20; display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { color:var(--gold); font-family:Georgia,serif; letter-spacing:.12em; font-weight:bold; font-size:clamp(18px,3vw,27px); }
+    .tag { color:var(--muted); font-size:12px; letter-spacing:.22em; text-transform:uppercase; }
+    main { width:min(1000px,88vw); margin:0 auto; }
+    .hero { padding:100px 0 74px; text-align:center; }
+    .crest { color:var(--gold); font-family:Georgia,serif; font-size:54px; line-height:1; }
+    h1 { margin:18px 0 10px; font-family:Georgia,serif; font-size:clamp(38px,8vw,76px); color:var(--gold); letter-spacing:.04em; }
+    .full { color:#eee; letter-spacing:.16em; text-transform:uppercase; font-size:clamp(11px,2vw,15px); }
+    .rule { width:100px; height:3px; background:var(--red); margin:30px auto; }
+    .intro { color:var(--muted); max-width:620px; margin:auto; line-height:1.7; }
+    section { padding:34px 0 54px; border-top:1px solid #ffffff20; }
+    h2 { color:var(--gold); font-family:Georgia,serif; letter-spacing:.1em; text-transform:uppercase; font-size:22px; }
+    .card { border:1px solid #ffffff25; background:linear-gradient(135deg,#171316dd,#09090bee); border-radius:18px; padding:25px; margin-top:20px; }
+    .artist { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .artist strong { display:block; font-size:25px; }
+    .sub { color:var(--muted); margin-top:7px; }
+    a.button { display:inline-block; padding:12px 18px; border-radius:30px; color:#090909; background:var(--gold); text-decoration:none; font-weight:bold; }
+    .release { display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    .release h3 { margin:0; font-size:25px; letter-spacing:.06em; }
+    .status { color:#ffcf75; border:1px solid #b9873d88; border-radius:30px; padding:8px 13px; font-size:12px; text-transform:uppercase; letter-spacing:.1em; }
+    footer { border-top:1px solid #ffffff20; padding:28px 7vw; color:#8f8989; text-align:center; font-size:12px; line-height:1.7; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">C.O.V.O.R.</div>
+    <div class="tag">Independent Record Label</div>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="crest">C</div>
+      <h1>C.O.V.O.R.</h1>
+      <div class="full">Classic October's Very Own Records</div>
+      <div class="rule"></div>
+      <p class="intro">The official artist roster and music catalogue. Discover the artists and releases from C.O.V.O.R.</p>
+    </div>
+
+    <section>
+      <h2>Artist Roster</h2>
+      <div class="card artist">
+        <div>
+          <strong>4t1 Xavage</strong>
+          <div class="sub">Artist · C.O.V.O.R.</div>
+        </div>
+        <a class="button" href="https://www.youtube.com/@4t1Xavage-p3z" target="_blank" rel="noopener">YouTube Channel</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Music Catalogue</h2>
+      <div class="card release">
+        <div>
+          <h3>MACHETTE</h3>
+          <div class="sub">4t1 Xavage · Single</div>
+        </div>
+        <span class="status">Upcoming release</span>
+      </div>
+    </section>
+  </main>
+  <footer>
+    C.O.V.O.R. — Classic October's Very Own Records<br>
+    Official roster and catalogue · Release information may be updated as music becomes available.
+  </footer>
+</body>
+</html>
